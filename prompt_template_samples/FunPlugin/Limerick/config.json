@@ -1,0 +1,25 @@
+{
+  "schema": 0,
+  "description": "Generate a funny limerick about a person",
+  "execution_settings": {
+    "default": {
+      "max_tokens": 200,
+      "temperature": 1.7,
+      "top_p": 0.1,
+      "presence_penalty": 0.1,
+      "frequency_penalty": 0.1
+    }
+  },
+  "input_variables": [
+    {
+      "name": "name",
+      "description": "",
+      "default": "Bob"
+    },
+    {
+      "name": "input",
+      "description": "",
+      "default": "Dogs"
+    }
+  ]
+}

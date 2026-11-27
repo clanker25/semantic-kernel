@@ -1,0 +1,13 @@
+{
+  "schema": 0,
+  "description": "Translate text to English and improve it",
+  "execution_settings": {
+    "default": {
+      "max_tokens": 3000,
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "presence_penalty": 1.0,
+      "frequency_penalty": 1.0
+    }
+  }
+}
